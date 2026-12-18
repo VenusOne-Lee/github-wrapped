@@ -1,0 +1,5 @@
+raw.json
+data.json
+*-findings.md
+out/
+__pycache__/
